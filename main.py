@@ -9,7 +9,7 @@ while True:
            host='localhost',
            database='fastapi',
            user='postgres',
-           password='@asdasd5655',
+           password='',
            cursor_factory=RealDictCursor
         )
         print("database connection is sucessfull")
